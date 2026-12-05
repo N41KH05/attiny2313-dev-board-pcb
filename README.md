@@ -20,8 +20,8 @@ A 2-layer through-hole training board for the **ATtiny2313** microcontroller. It
 
 ## Design
 
-- **Schematic:** drawn in KiCad ([`docs/schematic.pdf`](docs/schematic.pdf)).
-- **Layout:** 2 layers. Almost all the routing is on the bottom layer and the top is for the components, so the board is easy to make at school.
+- **Schematic:** provided by the course ([`docs/schematic.pdf`](docs/schematic.pdf)). I did the component placement and routing.
+- **Layout:** 2 layers, 100 × 80 mm. Almost all the routing is on the bottom layer, which also has a copper fill. The top is for the components, so the board is easy to make at school.
 - **Checks:** the design rule check finds no electrical problems: 0 unconnected pads and no clearance or short-circuit errors. The only warnings left are for silkscreen text touching pads or the board edge.
 
 The footprints came from the school's component library. They're saved inside the board file, so the project opens without that library. KiCad will warn that the library itself is missing.
